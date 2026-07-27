@@ -1,0 +1,8 @@
+{
+    "java.project.referencedLibraries": [
+        "/home/raphy/hadoop/share/hadoop/common/*.jar",
+        "/home/raphy/hadoop/share/hadoop/common/lib/*.jar",
+        "/home/raphy/hadoop/share/hadoop/mapreduce/*.jar",
+        "/home/raphy/hadoop/share/hadoop/hdfs/*.jar"
+    ]
+}
